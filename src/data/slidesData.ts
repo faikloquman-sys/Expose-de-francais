@@ -1,4 +1,4 @@
-export type StudentId = 1 | 2 | 3;
+export type StudentId = 1 | 2 | 3 | 4;
 
 export interface StudentAssignment {
   id: StudentId;
@@ -32,19 +32,26 @@ export const STUDENTS_PLAN: StudentAssignment[] = [
   {
     id: 1,
     label: 'Loquman Faik',
-    partTitle: 'Introduction, histoire et projets de transport 2030',
-    slideRange: 'Diapos 01 – 05',
+    partTitle: 'Introduction et histoire de la Coupe du monde',
+    slideRange: 'Diapos 01 – 03',
     firstSlideIndex: 0,
   },
   {
     id: 2,
-    label: 'Erragragui Kamal',
-    partTitle: 'Génie mécanique et avantages attendus (Tourisme, Emploi, Sport)',
-    slideRange: 'Diapos 06 – 09',
-    firstSlideIndex: 5,
+    label: 'Samir El Kaddioui',
+    partTitle: 'Le projet 2030 et le rôle du Génie mécanique',
+    slideRange: 'Diapos 04 – 06',
+    firstSlideIndex: 3,
   },
   {
     id: 3,
+    label: 'Erragragui Kamal',
+    partTitle: 'Les avantages attendus : Tourisme, Emploi, Image et Sport',
+    slideRange: 'Diapos 07 – 09',
+    firstSlideIndex: 6,
+  },
+  {
+    id: 4,
     label: 'Mohammed Yassin',
     partTitle: 'Les risques (Brésil 2014), Question ouverte et Conclusion',
     slideRange: 'Diapos 10 – 13',
@@ -67,7 +74,7 @@ export const SLIDES_DATA: SlideSummary[] = [
       'Histoire de la Coupe du monde, projets au Maroc, avantages espérés et risques à éviter.',
     exportBullets: [
       'EST C · Génie mécanique, 1re année · Année 2026–2027',
-      'Encadré par Mme Fettal · Présenté par 3 étudiants',
+      'Encadré par Mme Fettal · Présenté par 4 étudiants',
       'Comprendre les grands projets et les effets du Mondial 2030 au Maroc',
     ],
   },
@@ -78,11 +85,12 @@ export const SLIDES_DATA: SlideSummary[] = [
     titlePrefix: 'Plan de la ',
     titleHighlight: 'présentation',
     subtitle:
-      '3 parties simples, présentées par 3 étudiants.',
+      '4 parties simples, présentées par 4 étudiants.',
     exportBullets: [
-      'Loquman Faik (Diapos 1–5) : Introduction, histoire, 3 pays hôtes et projets de transport',
-      'Erragragui Kamal (Diapos 6–9) : Rôle du génie mécanique et avantages attendus',
-      'Mohammed Yassin (Diapos 10–13) : Problèmes possibles (Brésil 2014), Question ouverte et Conclusion',
+      'Loquman Faik (Diapos 1–3) : Introduction et histoire de la Coupe du monde',
+      'Samir El Kaddioui (Diapos 4–6) : Le projet 2030 et les travaux en Génie mécanique',
+      'Erragragui Kamal (Diapos 7–9) : Les avantages attendus (Tourisme, Emploi, Image et Sport)',
+      'Mohammed Yassin (Diapos 10–13) : Les problèmes possibles (Brésil 2014), Question ouverte et Conclusion',
     ],
   },
   {
@@ -101,7 +109,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 4,
-    student: 1,
+    student: 2,
     section: '02 · Projet 2030',
     titlePrefix: '3 pays organisent le ',
     titleHighlight: 'Mondial',
@@ -116,7 +124,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 5,
-    student: 1,
+    student: 2,
     section: '02 · Grands travaux',
     titlePrefix: 'Les projets de ',
     titleHighlight: 'transport',
@@ -145,7 +153,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 7,
-    student: 2,
+    student: 3,
     section: '03 · Avantages',
     titlePrefix: 'Plus de ',
     titleHighlight: 'touristes',
@@ -160,7 +168,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 8,
-    student: 2,
+    student: 3,
     section: '03 · Avantages',
     titlePrefix: 'Création d’',
     titleHighlight: 'emplois',
@@ -174,7 +182,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 9,
-    student: 2,
+    student: 3,
     section: '03 · Avantages',
     titlePrefix: 'Image du Maroc et ',
     titleHighlight: 'sport',
@@ -188,7 +196,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 10,
-    student: 3,
+    student: 4,
     section: '04 · Risques (Brésil 2014)',
     titlePrefix: 'Coût élevé et ',
     titleHighlight: 'stades',
@@ -203,7 +211,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 11,
-    student: 3,
+    student: 4,
     section: '04 · Risques (Brésil 2014)',
     titlePrefix: 'Problèmes sociaux et ',
     titleHighlight: 'inégalités',
@@ -217,7 +225,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 12,
-    student: 3,
+    student: 4,
     section: '05 · Question ouverte',
     titlePrefix: 'Est-ce que le Maroc a fait un ',
     titleHighlight: 'bon choix',
@@ -232,7 +240,7 @@ export const SLIDES_DATA: SlideSummary[] = [
   },
   {
     id: 13,
-    student: 3,
+    student: 4,
     section: 'Fin',
     titlePrefix: 'Merci pour votre ',
     titleHighlight: 'attention',
@@ -240,7 +248,7 @@ export const SLIDES_DATA: SlideSummary[] = [
     exportBullets: [
       'Merci pour votre attention',
       'EST C · Génie mécanique 1re année · Année 2026–2027',
-      'Encadré par Mme Fettal · Loquman Faik, Erragragui Kamal et Mohammed Yassin',
+      'Encadré par Mme Fettal · Loquman Faik, Samir El Kaddioui, Erragragui Kamal et Mohammed Yassin',
     ],
   },
 ];

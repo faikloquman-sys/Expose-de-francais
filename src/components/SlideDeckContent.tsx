@@ -196,6 +196,7 @@ const Slide02Plan: React.FC<{
 }> = ({ slideMeta, onGoToSlide }) => {
   const accentColors = [
     'text-[#FDE04F]',
+    'text-sky-300',
     'text-emerald-400',
     'text-[#EF4444]',
   ];
@@ -217,7 +218,7 @@ const Slide02Plan: React.FC<{
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="grid min-h-0 flex-1 grid-cols-1 gap-4 md:grid-cols-3"
+        className="grid min-h-0 flex-1 grid-cols-1 gap-4 sm:grid-cols-2"
       >
         {STUDENTS_PLAN.map((st, idx) => (
           <motion.button
