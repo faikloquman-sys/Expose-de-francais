@@ -1,0 +1,6 @@
+{
+  "name": "Le Mondial 2030 au Maroc — Présentation EST",
+  "description": "Présentation interactive et animée en 12 diapositives sur le Mondial 2030 au Maroc pour les étudiants de l'EST C (Génie mécanique), avec export Google Slides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
